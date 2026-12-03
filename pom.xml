@@ -11,7 +11,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
     </parent>
 
     <properties>
@@ -20,10 +20,10 @@
         <changelist>-SNAPSHOT</changelist>
         <java.version>25</java.version>
         <kotlin.version>2.4.21</kotlin.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <mockk.version>1.14.12</mockk.version>
-        <felles.version>4.20261026180911_c3ff6d9</felles.version>
-        <kontrakter.version>4.0_20261108214032_20eed0c</kontrakter.version>
+        <felles.version>4.20261127164752_2baa611</felles.version>
+        <kontrakter.version>4.0_20261127113057_46c44cb</kontrakter.version>
         <start-class>no.nav.familie.ef.søknad.ApplicationKt</start-class>
     </properties>
 
@@ -156,7 +156,7 @@
         <dependency>
             <groupId>no.nav.security</groupId>
             <artifactId>mock-oauth2-server</artifactId>
-            <version>6.1.5</version>
+            <version>7.0.2</version>
             <scope>test</scope>
         </dependency>
         <dependency>
