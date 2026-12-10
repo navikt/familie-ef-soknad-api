@@ -46,13 +46,13 @@ spec:
       rules:
         - application: familie-ef-mottak
         - application: familie-ef-sak
+        - application: familie-integrasjoner
         - application: "safselvbetjening"
           namespace: "teamdokumenthandtering"
           cluster: "prod-fss"
         - application: logging
           namespace: nais-system
       external:
-        - host: familie-integrasjoner.prod-fss-pub.nais.io
         - host: pdl-api.prod-fss-pub.nais.io
         - host: familie-ef-mottak.prod-fss-pub.nais.io
         - host: teamfamilie-unleash-api.nav.cloud.nais.io

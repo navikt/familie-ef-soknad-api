@@ -7,8 +7,7 @@ familie:
       uri: http://familie-ef-sak/api
       audience: dev-gcp:teamfamilie:familie-ef-sak
   integrasjoner:
-    uri:  https://familie-integrasjoner.dev-fss-pub.nais.io/api
-    scope: api://dev-fss.teamfamilie.familie-integrasjoner/.default
+    uri: http://familie-integrasjoner/api
 
 cors:
   allowed_origins:
