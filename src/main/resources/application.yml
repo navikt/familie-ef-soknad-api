@@ -21,8 +21,7 @@ familie:
       uri: http://familie-ef-sak/api
       audience: prod-gcp:teamfamilie:familie-ef-sak
   integrasjoner:
-    uri:  https://familie-integrasjoner.prod-fss-pub.nais.io/api
-    scope: ${FAMILIE_INTEGRASJONER_SCOPE}
+    uri: http://familie-integrasjoner/api
 
 regelverk:
   alder:
